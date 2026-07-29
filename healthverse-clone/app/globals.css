@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070b14;
+    color: #dce3ef;
+  }
+}
+
+@layer components {
+  /* Reused on every section title across the page */
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-navy-700 bg-navy-800 px-4 py-1 text-xs font-medium text-brand-300;
+  }
+
+  /* Reused on every card (features, pricing, groups, posts) */
+  .card {
+    @apply rounded-2xl border border-navy-700 bg-navy-800/60 p-6 backdrop-blur-sm transition-colors hover:border-brand-600;
+  }
+
+  /* Primary gradient button, reused in nav, hero, CTA */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-500 to-brand-400 px-5 py-2.5 text-sm font-semibold text-navy-950 shadow-glow transition-transform hover:scale-[1.03];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 rounded-full border border-navy-600 bg-navy-800 px-5 py-2.5 text-sm font-semibold text-slate-200 transition-colors hover:border-brand-500;
+  }
+}
